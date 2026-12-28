@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OcultechIA // Arquivo Digital</title>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="scanlines" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <span class="status-dot"></span>
+        <span class="brand-name">OCULTECH<span class="accent">IA</span></span>
+      </div>
+      <nav class="nav-links">
+        <a href="#transmissao">Transmissão</a>
+        <a href="#dossies">Dossiês</a>
+        <a href="#manifesto">Manifesto</a>
+        <a href="https://youtube.com" target="_blank" rel="noopener" class="btn-outline">Inscrever-se</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <p class="terminal-tag">[SISTEMA ATIVO // INDEXAÇÃO DE ANOMALIAS]</p>
+        <h1 class="glitch" data-text="O que a internet tentou apagar — e o que a IA anda desenterrando.">
+          O que a internet tentou apagar — e o que a IA anda desenterrando.
+        </h1>
+        <p class="subtitle">
+          Investigamos falhas na matriz digital, arquivos esquecidos, bastidores da inteligência artificial e enigmas nos limites dos sistemas.
+        </p>
+        <div class="hero-actions">
+          <a href="https://youtube.com" target="_blank" rel="noopener" class="btn-primary">Acessar Canal no YouTube</a>
+          <a href="https://www.instagram.com/ocultechia/" target="_blank" rel="noopener" class="btn-secondary">Logs no Instagram</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="transmissao" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="code-label">// ÚLTIMA TRANSMISSÃO</span>
+          <h2>Arquivo em Destaque</h2>
+        </div>
+        <div class="video-frame">
+          <!-- Substitua o ID do vídeo após /embed/ pelo ID de qualquer episódio seu -->
+          <iframe
+            src="https://youtube.com"
+            title="OcultechIA - Episódio em Destaque"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen>
+          </iframe>
+        </div>
+      </div>
+    </section>
+
+    <section id="dossies" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="code-label">// ARQUIVOS DESCLASSIFICADOS</span>
+          <h2>Dossiês & Episódios</h2>
+        </div>
+
+        <div class="filter-bar">
+          <button class="filter-btn active" data-filter="all">Todos</button>
+          <button class="filter-btn" data-filter="glitch">Glitch & Realidade</button>
+          <button class="filter-btn" data-filter="arquivo">Arquivos Ocultos</button>
+        </div>
+
+        <div class="grid" id="dossies-grid">
+          <article class="card" data-category="glitch">
+            <div class="card-meta">EP. 02 // REALIDADE</div>
+            <h3>A Falha na Realidade</h3>
+            <p>De glitches em jogos clássicos às fronteiras de processamento: o que acontece quando o sistema mostra suas costuras.</p>
+            <a href="https://youtube.com" target="_blank" rel="noopener" class="card-link">Abrir registro →</a>
+          </article>
+
+          <article class="card" data-category="arquivo">
+            <div class="card-meta">EP. 04 // REDE</div>
+            <h3>Nada na Rede Some de Verdade</h3>
+            <p>O que parece apagado apenas mudou de prateleira — esperando ser reindexado nas camadas profundas da web.</p>
+            <a href="https://youtube.com" target="_blank" rel="noopener" class="card-link">Abrir registro →</a>
+          </article>
+
+          <article class="card" data-category="glitch">
+            <div class="card-meta">ARQUIVO // VESPER</div>
+            <h3>Projeto Vesper</h3>
+            <p>Relatório técnico sobre a anomalia visual que ficou presa na tela e os rastros deixados no código.</p>
+            <a href="https://youtube.com" target="_blank" rel="noopener" class="card-link">Abrir registro →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="manifesto" class="section">
+      <div class="container">
+        <div class="terminal-box">
+          <div class="terminal-header">
+            <span></span><span></span><span></span>
+            <p>log_sistema.txt</p>
+          </div>
+          <div class="terminal-body">
+            <p><span class="prompt">&gt;</span> "A Filosofia diz: escolha o bem. Log da vida real: ative o firewall antes."</p>
+            <p><span class="prompt">&gt;</span> OcultechIA é um laboratório narrativo onde inteligência artificial, mistérios da rede e teoria dos sistemas se cruzam.</p>
+            <p class="cursor-line"><span class="prompt">&gt;</span> <span id="typed-status">Aguardando próxima transmissão...</span><span class="cursor">_</span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> OcultechIA — Todos os registros monitorados.</p>
+      <div class="footer-links">
+        <a href="https://youtube.com" target="_blank" rel="noopener">YouTube</a>
+        <a href="https://www.instagram.com/ocultechia/" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
